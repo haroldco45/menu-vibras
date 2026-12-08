@@ -1,0 +1,112 @@
+[
+ {
+  "archivo": "img/banco-bandeja-paisa.jpg",
+  "nombre": "Bandeja paisa",
+  "nombreEn": "Bandeja paisa"
+ },
+ {
+  "archivo": "img/banco-sancocho.jpg",
+  "nombre": "Sancocho",
+  "nombreEn": "Sancocho soup"
+ },
+ {
+  "archivo": "img/banco-ajiaco.jpg",
+  "nombre": "Ajiaco",
+  "nombreEn": "Ajiaco soup"
+ },
+ {
+  "archivo": "img/banco-arroz-con-pollo.jpg",
+  "nombre": "Arroz con pollo",
+  "nombreEn": "Chicken and rice"
+ },
+ {
+  "archivo": "img/banco-pollo-asado.jpg",
+  "nombre": "Pollo asado",
+  "nombreEn": "Roast chicken"
+ },
+ {
+  "archivo": "img/banco-chicharron.jpg",
+  "nombre": "Chicharrón",
+  "nombreEn": "Pork crackling"
+ },
+ {
+  "archivo": "img/banco-mondongo.jpg",
+  "nombre": "Mondongo",
+  "nombreEn": "Tripe soup"
+ },
+ {
+  "archivo": "img/banco-hamburguesa.jpg",
+  "nombre": "Hamburguesa",
+  "nombreEn": "Burger"
+ },
+ {
+  "archivo": "img/banco-perro-caliente.jpg",
+  "nombre": "Perro caliente",
+  "nombreEn": "Hot dog"
+ },
+ {
+  "archivo": "img/banco-pizza.jpg",
+  "nombre": "Pizza",
+  "nombreEn": "Pizza"
+ },
+ {
+  "archivo": "img/banco-salchipapa.jpg",
+  "nombre": "Salchipapa",
+  "nombreEn": "Sausage and fries"
+ },
+ {
+  "archivo": "img/banco-empanadas.jpg",
+  "nombre": "Empanadas",
+  "nombreEn": "Empanadas"
+ },
+ {
+  "archivo": "img/banco-arepa.jpg",
+  "nombre": "Arepa",
+  "nombreEn": "Arepa"
+ },
+ {
+  "archivo": "img/banco-arepa-rellena.jpg",
+  "nombre": "Arepa rellena",
+  "nombreEn": "Stuffed arepa"
+ },
+ {
+  "archivo": "img/banco-patacon.jpg",
+  "nombre": "Patacón",
+  "nombreEn": "Fried plantain"
+ },
+ {
+  "archivo": "img/banco-bunuelos.jpg",
+  "nombre": "Buñuelos",
+  "nombreEn": "Cheese fritters"
+ },
+ {
+  "archivo": "img/banco-ensalada.jpg",
+  "nombre": "Ensalada",
+  "nombreEn": "Salad"
+ },
+ {
+  "archivo": "img/banco-jugo-natural.jpg",
+  "nombre": "Jugo natural",
+  "nombreEn": "Fresh juice"
+ },
+ {
+  "archivo": "img/banco-limonada.jpg",
+  "nombre": "Limonada",
+  "nombreEn": "Lemonade"
+ },
+ {
+  "archivo": "img/banco-cafe.jpg",
+  "nombre": "Café",
+  "nombreEn": "Coffee"
+ },
+ {
+  "archivo": "img/banco-postre.jpg",
+  "nombre": "Postre",
+  "nombreEn": "Dessert"
+ },
+ {
+  "archivo": "img/banco-helado.jpg",
+  "nombre": "Helado",
+  "nombreEn": "Ice cream"
+ }
+]
