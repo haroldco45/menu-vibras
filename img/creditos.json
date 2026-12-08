@@ -8,18 +8,20 @@
   "saltar": 0
  },
  "hero2": {
-  "archivo": "File:Robot chef cooking with spices.png",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Robot_chef_cooking_with_spices.png",
-  "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Prototyperspective\" class=\"mw-redirect\" title=\"User:Prototyperspective\">Prototyperspective</a>",
-  "licencia": "CC0",
-  "buscar": "cambiar"
+  "archivo": "File:Salim's, Turnpike Lane, London, England preparing and grilling kebabs.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Salim%27s,_Turnpike_Lane,_London,_England_preparing_and_grilling_kebabs.jpg",
+  "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+  "licencia": "CC BY-SA 4.0",
+  "buscar": "cook preparing food restaurant kitchen",
+  "saltar": 0
  },
  "hero3": {
-  "archivo": "File:McDonald's and Burger King, Cartagena, Colombia (24191205669).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:McDonald%27s_and_Burger_King,_Cartagena,_Colombia_(24191205669).jpg",
-  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/59398780@N00\">Joe Ross</a> from Lansing, Michigan",
-  "licencia": "CC BY-SA 2.0",
-  "buscar": "cambiar"
+  "archivo": "File:Twice round the clock; or, The hours of the day and night in London (1859) (14592239830).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Twice_round_the_clock;_or,_The_hours_of_the_day_and_night_in_London_(1859)_(14592239830).jpg",
+  "autor": "<p>Sala, George Augustus, 1828-1895;\n</p>\nMcConnell, William, 1833-1867",
+  "licencia": "No restrictions",
+  "buscar": "restaurant dining room people eating dinner",
+  "saltar": 0
  },
  "hero4": {
   "archivo": "File:Thai Street vendor at Soda City Market.jpg",
@@ -30,11 +32,12 @@
   "saltar": 0
  },
  "paso1": {
-  "archivo": "File:Jim Weaver (6869495354).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Jim_Weaver_(6869495354).jpg",
-  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/95777434@N00\">Princeton Public Library</a> from Princeton NJ, USA",
-  "licencia": "CC BY 2.0",
-  "buscar": "cambiar"
+  "archivo": "File:Pesto Pasta.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pesto_Pasta.jpg",
+  "autor": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Chef_Juuko_Denis&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Chef Juuko Denis (page does not exist)\">Chef Juuko Denis</a>",
+  "licencia": "CC0",
+  "buscar": "chef plating dish kitchen",
+  "saltar": 0
  },
  "paso2": {
   "archivo": "File:Woman sitting in cafe enjoying coffee and using smartphone while laptop rests on table.jpg",
@@ -61,11 +64,12 @@
   "saltar": 0
  },
  "f2": {
-  "archivo": "File:Motion X GPS and OSM.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Motion_X_GPS_and_OSM.jpg",
-  "autor": "Harry Wood",
-  "licencia": "CC BY-SA 2.0",
-  "buscar": "cambiar"
+  "archivo": "File:Hand holding Smartphone.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hand_holding_Smartphone.jpg",
+  "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Mictlancihuatl\" title=\"User:Mictlancihuatl\">Mictlancihuatl</a>",
+  "licencia": "CC BY-SA 4.0",
+  "buscar": "person holding smartphone",
+  "saltar": 0
  },
  "f3": {
   "archivo": "File:Flambéing pork in the kitchen of a restaurant in Canada.jpg",
@@ -100,11 +104,12 @@
   "saltar": 0
  },
  "historia": {
-  "archivo": "File:Mount Lofty Summit. Carminow House and tower. Built in 1885 for Sir Thomas Elder. Later owned by Sir Langdon Bonython. (16042284379).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Lofty_Summit._Carminow_House_and_tower._Built_in_1885_for_Sir_Thomas_Elder._Later_owned_by_Sir_Langdon_Bonython._(16042284379).jpg",
-  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/82134796@N03\">denisbin</a> from Adelaide, Australia",
+  "archivo": "File:Plaza San Diego at night, Cartagena, Colombia (24503694241).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_San_Diego_at_night,_Cartagena,_Colombia_(24503694241).jpg",
+  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/59398780@N00\">Joe Ross</a> from Lansing, Michigan",
   "licencia": "CC BY-SA 2.0",
-  "buscar": "cambiar"
+  "buscar": "Colombian cuisine cooking",
+  "saltar": 0
  },
  "banco-bandeja-paisa": {
   "archivo": "File:Bandeja paisa 30062011.jpg",
@@ -187,11 +192,12 @@
   "saltar": 0
  },
  "banco-salchipapa": {
-  "archivo": "File:Alan Moore (2).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Alan_Moore_(2).jpg",
-  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/48573253@N00\">Fimb</a>",
+  "archivo": "File:Salchipapas Plaza de Armas.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Salchipapas_Plaza_de_Armas.jpg",
+  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/44124369279@N01\">Jorge Gobbi</a>",
   "licencia": "CC BY 2.0",
-  "buscar": "cambiar"
+  "buscar": "salchipapas",
+  "saltar": 0
  },
  "banco-empanadas": {
   "archivo": "File:Empanada colombiana.jpg",
@@ -258,18 +264,20 @@
   "saltar": 0
  },
  "banco-cafe": {
-  "archivo": "File:Coffee brewing at Juan Valdez, Cartagena, Colombia (24452105912).jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Coffee_brewing_at_Juan_Valdez,_Cartagena,_Colombia_(24452105912).jpg",
-  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/59398780@N00\">Joe Ross</a> from Lansing, Michigan",
+  "archivo": "File:A small cup of coffee.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+  "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"http://assembleme.com/\">Julius Schorzman</a>",
   "licencia": "CC BY-SA 2.0",
-  "buscar": "cambiar"
+  "buscar": "cup of black coffee",
+  "saltar": 0
  },
  "banco-postre": {
-  "archivo": "File:Tres leches cake.jpg",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Tres_leches_cake.jpg",
-  "autor": "",
-  "licencia": "CC BY-SA 2.0",
-  "buscar": "cambiar"
+  "archivo": "File:Trileche and fruits.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Trileche_and_fruits.jpg",
+  "autor": "<a href=\"//commons.wikimedia.org/wiki/User:E4024\" class=\"mw-redirect\" title=\"User:E4024\">E4024</a>",
+  "licencia": "CC BY-SA 4.0",
+  "buscar": "tres leches dessert slice",
+  "saltar": 0
  },
  "banco-helado": {
   "archivo": "File:Ice cream cone with spoon.jpg",
