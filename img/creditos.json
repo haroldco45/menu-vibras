@@ -11,13 +11,15 @@
   "archivo": "File:Robot chef cooking with spices.png",
   "pagina": "https://commons.wikimedia.org/wiki/File:Robot_chef_cooking_with_spices.png",
   "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Prototyperspective\" class=\"mw-redirect\" title=\"User:Prototyperspective\">Prototyperspective</a>",
-  "licencia": "CC0"
+  "licencia": "CC0",
+  "buscar": "cambiar"
  },
  "hero3": {
   "archivo": "File:McDonald's and Burger King, Cartagena, Colombia (24191205669).jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:McDonald%27s_and_Burger_King,_Cartagena,_Colombia_(24191205669).jpg",
   "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/59398780@N00\">Joe Ross</a> from Lansing, Michigan",
-  "licencia": "CC BY-SA 2.0"
+  "licencia": "CC BY-SA 2.0",
+  "buscar": "cambiar"
  },
  "hero4": {
   "archivo": "File:Thai Street vendor at Soda City Market.jpg",
@@ -31,7 +33,8 @@
   "archivo": "File:Jim Weaver (6869495354).jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Jim_Weaver_(6869495354).jpg",
   "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/95777434@N00\">Princeton Public Library</a> from Princeton NJ, USA",
-  "licencia": "CC BY 2.0"
+  "licencia": "CC BY 2.0",
+  "buscar": "cambiar"
  },
  "paso2": {
   "archivo": "File:Woman sitting in cafe enjoying coffee and using smartphone while laptop rests on table.jpg",
@@ -61,7 +64,8 @@
   "archivo": "File:Motion X GPS and OSM.jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Motion_X_GPS_and_OSM.jpg",
   "autor": "Harry Wood",
-  "licencia": "CC BY-SA 2.0"
+  "licencia": "CC BY-SA 2.0",
+  "buscar": "cambiar"
  },
  "f3": {
   "archivo": "File:Flambéing pork in the kitchen of a restaurant in Canada.jpg",
@@ -99,7 +103,8 @@
   "archivo": "File:Mount Lofty Summit. Carminow House and tower. Built in 1885 for Sir Thomas Elder. Later owned by Sir Langdon Bonython. (16042284379).jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Lofty_Summit._Carminow_House_and_tower._Built_in_1885_for_Sir_Thomas_Elder._Later_owned_by_Sir_Langdon_Bonython._(16042284379).jpg",
   "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/82134796@N03\">denisbin</a> from Adelaide, Australia",
-  "licencia": "CC BY-SA 2.0"
+  "licencia": "CC BY-SA 2.0",
+  "buscar": "cambiar"
  },
  "banco-bandeja-paisa": {
   "archivo": "File:Bandeja paisa 30062011.jpg",
@@ -185,7 +190,8 @@
   "archivo": "File:Alan Moore (2).jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Alan_Moore_(2).jpg",
   "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/48573253@N00\">Fimb</a>",
-  "licencia": "CC BY 2.0"
+  "licencia": "CC BY 2.0",
+  "buscar": "cambiar"
  },
  "banco-empanadas": {
   "archivo": "File:Empanada colombiana.jpg",
@@ -255,13 +261,15 @@
   "archivo": "File:Coffee brewing at Juan Valdez, Cartagena, Colombia (24452105912).jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Coffee_brewing_at_Juan_Valdez,_Cartagena,_Colombia_(24452105912).jpg",
   "autor": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/59398780@N00\">Joe Ross</a> from Lansing, Michigan",
-  "licencia": "CC BY-SA 2.0"
+  "licencia": "CC BY-SA 2.0",
+  "buscar": "cambiar"
  },
  "banco-postre": {
   "archivo": "File:Tres leches cake.jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Tres_leches_cake.jpg",
   "autor": "",
-  "licencia": "CC BY-SA 2.0"
+  "licencia": "CC BY-SA 2.0",
+  "buscar": "cambiar"
  },
  "banco-helado": {
   "archivo": "File:Ice cream cone with spoon.jpg",
