@@ -15,6 +15,11 @@
   "nombreEn": "Ajiaco soup"
  },
  {
+  "archivo": "img/banco-pescado-frito.jpg",
+  "nombre": "Pescado frito",
+  "nombreEn": "Fried fish"
+ },
+ {
   "archivo": "img/banco-arroz-con-pollo.jpg",
   "nombre": "Arroz con pollo",
   "nombreEn": "Chicken and rice"
@@ -23,6 +28,11 @@
   "archivo": "img/banco-pollo-asado.jpg",
   "nombre": "Pollo asado",
   "nombreEn": "Roast chicken"
+ },
+ {
+  "archivo": "img/banco-carne-asada.jpg",
+  "nombre": "Carne asada",
+  "nombreEn": "Grilled beef"
  },
  {
   "archivo": "img/banco-chicharron.jpg",
@@ -78,6 +88,11 @@
   "archivo": "img/banco-bunuelos.jpg",
   "nombre": "Buñuelos",
   "nombreEn": "Cheese fritters"
+ },
+ {
+  "archivo": "img/banco-calentado.jpg",
+  "nombre": "Desayuno calentado",
+  "nombreEn": "Colombian breakfast"
  },
  {
   "archivo": "img/banco-ensalada.jpg",

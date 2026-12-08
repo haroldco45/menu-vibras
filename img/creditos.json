@@ -270,5 +270,29 @@
   "licencia": "CC0",
   "buscar": "ice cream cone",
   "saltar": 0
+ },
+ "banco-pescado-frito": {
+  "archivo": "File:Liat Portal for Foodie Disorder - Fried Tilapia with Roasted Potatoes and Onions.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fried_Tilapia_with_Roasted_Potatoes_and_Onions.jpg",
+  "autor": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:HaJunkiyada&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:HaJunkiyada (page does not exist)\">HaJunkiyada</a>",
+  "licencia": "CC BY-SA 4.0",
+  "buscar": "fried tilapia plate",
+  "saltar": 0
+ },
+ "banco-carne-asada": {
+  "archivo": "File:Grilled steak served on a plate with avocado and sauce.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grilled_steak_served_on_a_plate_with_avocado_and_sauce.jpg",
+  "autor": "<a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\">Shixart1985</a>",
+  "licencia": "CC BY 2.0",
+  "buscar": "grilled steak plate",
+  "saltar": 0
+ },
+ "banco-calentado": {
+  "archivo": "File:I love my friends that made me breakfast medellin colombia arepas love.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:I_love_my_friends_that_made_me_breakfast_medellin_colombia_arepas_love.jpg",
+  "autor": "mafo souza",
+  "licencia": "CC BY 2.0",
+  "buscar": "Colombian breakfast eggs arepa",
+  "saltar": 0
  }
 }
