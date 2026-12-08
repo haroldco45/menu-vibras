@@ -19,13 +19,16 @@ fotos = json.load(open('fotos.json'))
 try: creditos = json.load(open('img/creditos.json'))
 except Exception: creditos = {}
 usados = {c.get('archivo') for c in creditos.values()}
+malos = set()  # fotos que se cambiaron: no se vuelven a usar
 solo_faltantes = os.environ.get('TODAS') != '1'
 os.makedirs('img', exist_ok=True)
 for clave, c in fotos.items():
     if clave.startswith('_'): continue
     destino = f'img/{clave}.jpg'
-    fijo = creditos.get(clave, {}).get('archivo') == ('File:' + c['archivo'] if c.get('archivo') else None)
-    if solo_faltantes and os.path.exists(destino) and clave in creditos and (not c.get('archivo') or fijo): continue
+    previo = creditos.get(clave, {})
+    igual = previo.get('archivo') == 'File:' + c['archivo'] if c.get('archivo') else previo.get('buscar', c.get('buscar')) == c.get('buscar') and previo.get('saltar', 0) == int(c.get('saltar', 0))
+    if solo_faltantes and os.path.exists(destino) and previo and igual: continue
+    if previo.get('archivo'): usados.discard(previo['archivo']); malos.add(previo['archivo'])
     try:
         pages = info_archivo(c['archivo']) if c.get('archivo') else candidatos(c['buscar'])
     except Exception as e:
@@ -34,7 +37,7 @@ for clave, c in fotos.items():
     for p in pages:
         ii = (p.get('imageinfo') or [{}])[0]
         if ii.get('mime') not in ('image/jpeg', 'image/png') or ii.get('width', 0) < 700: continue
-        if p['title'] in usados: continue
+        if p['title'] in usados or p['title'] in malos: continue
         if salto: salto -= 1; continue
         try: im = Image.open(io.BytesIO(get(ii.get('thumburl') or ii['url']))).convert('RGB')
         except Exception as e: print('fallo', p['title'], e); continue
@@ -42,7 +45,8 @@ for clave, c in fotos.items():
         im.save(destino, quality=80, optimize=True, progressive=True)
         meta = ii.get('extmetadata', {})
         creditos[clave] = {'archivo': p['title'], 'pagina': ii.get('descriptionurl'),
-                           'autor': (meta.get('Artist', {}).get('value') or '')[:200], 'licencia': meta.get('LicenseShortName', {}).get('value')}
+                           'autor': (meta.get('Artist', {}).get('value') or '')[:200], 'licencia': meta.get('LicenseShortName', {}).get('value'),
+                           'buscar': c.get('buscar'), 'saltar': int(c.get('saltar', 0))}
         usados.add(p['title']); ok = True
         print(clave, '<-', p['title']); break
     if not ok: print('SIN FOTO para', clave, file=sys.stderr)
