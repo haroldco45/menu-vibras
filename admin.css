@@ -90,3 +90,4 @@ body.admin{background:#fbf5ee}
   .aviso-qr h1{font-size:44px}.aviso-qr img{width:340px;height:340px;margin:20px auto}
   .ticket{width:72mm;font:12px/1.35 monospace}
 }
+@media(max-width:600px){.fila>.titulo-v{min-width:100%;margin-bottom:2px}}
