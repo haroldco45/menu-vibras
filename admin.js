@@ -481,7 +481,7 @@ async function abrirSuper() {
 function pintarSuper() {
   const q = $('qSuper').value.toLowerCase();
   const l = superLista.filter((r) => !q || [r.slug, r.nombre, r.ciudad, r.whatsapp].join(' ').toLowerCase().includes(q)).sort((a, b) => (b.creado || '').localeCompare(a.creado || ''));
-  $('listaSuper').innerHTML = `<p class="mut" style="margin-bottom:10px">${l.length} ${M.t('negocios', 'businesses')}</p>` + l.map((r) => `<div class="fila-super">
+  $('listaSuper').innerHTML = `<p class="mut" style="margin-bottom:10px">${l.length} ${l.length === 1 ? M.t('negocio', 'business') : M.t('negocios', 'businesses')}</p>` + l.map((r) => `<div class="fila-super">
     <div class="tx"><b>${M.esc(r.nombre)}</b> <span class="mut">/r/${M.esc(r.slug)} · ${M.esc(r.ciudad || '')} · ${r.productos} ${M.t('platos', 'dishes')}</span><br><small class="mut">${M.t('Creada', 'Created')} ${(r.creado || '').slice(0, 10)} · WhatsApp ${M.esc(r.whatsapp)}</small></div>
     <a class="btn sec peq" href="/r/${M.esc(r.slug)}" target="_blank" rel="noopener">${M.t('Ver', 'View')}</a>
     <a class="btn wa peq" href="https://wa.me/57${M.esc(r.whatsapp)}" target="_blank" rel="noopener">WhatsApp</a>
