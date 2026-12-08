@@ -1,0 +1,73 @@
+/* Carta del restaurante — Menú Vibras */
+body.carta{background:#fff8f0;padding-bottom:110px}
+.wrap-c{max-width:760px;margin:0 auto;padding:0 16px}
+.portada-c{position:relative;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;overflow:hidden;background:#1d1410}
+.foto-c{position:absolute;inset:0;background-size:cover;background-position:center;animation:zoomc 20s ease-in-out infinite alternate}
+@keyframes zoomc{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-1%,-1%)}}
+.portada-c::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0006 0%,#0000 30%,#1d1410f0 100%)}
+.barra-c{position:relative;z-index:2;display:flex;gap:8px;padding:14px 16px;align-items:center}
+.chip.vidrio{background:#ffffff26;border-color:#ffffff40;color:#fff;backdrop-filter:blur(8px);text-decoration:none}
+.chip.vidrio b{color:var(--amarillo);margin-left:1px}
+.datos-c{position:relative;z-index:2;display:flex;gap:14px;align-items:flex-end;padding:0 16px 22px;max-width:760px;margin:0 auto;width:100%;animation:sube .8s both}
+.logo-c{width:86px;height:86px;border-radius:24px;background:#fff center/cover;border:3px solid #fff;flex:none;box-shadow:0 10px 26px -10px #000}
+.datos-c h1{font-size:clamp(30px,7vw,44px)}
+.datos-c p{color:#f2dfcc}
+.pildora{display:inline-flex;align-items:center;gap:6px;background:#ffffffe6;color:var(--tx);padding:6px 12px;border-radius:99px;font-size:12.5px;font-weight:700}
+.aviso-c{background:#fff3cd;color:#6b4e00;padding:12px 16px;text-align:center;font-weight:600;font-size:14px}
+.cerrado-c{background:#2b1712;color:#ffd9c9;padding:12px 16px;text-align:center;font-weight:700}
+.nav-c{position:sticky;top:0;z-index:30;background:#fff8f0ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:12px}
+.nav-c input{border-radius:99px;padding:12px 18px}
+.tabs-c{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;max-width:760px;margin:0 auto;scrollbar-width:none}
+.tabs-c::-webkit-scrollbar{display:none}
+.tabs-c .chip.on{background:var(--acento);border-color:var(--acento);color:#fff}
+.sec-c{padding-top:22px;scroll-margin-top:130px}
+.sec-c h2{font-size:26px;margin-bottom:12px}
+.destacados{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.destacados::-webkit-scrollbar{display:none}
+.dest{flex:0 0 230px;scroll-snap-align:start;border-radius:22px;overflow:hidden;background:#fff;box-shadow:var(--sombra);text-align:left;position:relative;animation:aparece .5s both}
+.dest .ft{height:150px;background:var(--bg2) center/cover}
+.dest .tx{padding:12px 14px}
+.dest b{font:800 17px 'Bricolage Grotesque';display:block}
+.dest .pr{color:var(--acento);font-weight:800}
+.dest .marca-dest{position:absolute;top:10px;left:10px;background:var(--amarillo);color:#3b2600;font-size:11px;font-weight:800;padding:5px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.05em}
+.prod{display:flex;gap:14px;background:#fff;border-radius:20px;padding:12px;margin-bottom:12px;border:1px solid var(--line);text-align:left;width:100%;align-items:center;transition:transform .2s,box-shadow .2s;animation:aparece .45s both}
+.prod:hover{transform:translateY(-2px);box-shadow:var(--sombra)}
+.prod .ft{width:104px;height:104px;border-radius:16px;background:var(--bg2) center/cover;flex:none}
+.prod .tx{flex:1;min-width:0}
+.prod h3{font-size:18px}
+.prod p{font-size:13.5px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:3px 0 6px}
+.prod .pr{font-weight:800;color:var(--tx)}
+.prod .mas{width:40px;height:40px;border-radius:50%;background:var(--acento);color:#fff;font:800 22px/1 Inter;flex:none;display:grid;place-items:center;box-shadow:0 8px 18px -8px var(--acento)}
+.prod.agotado{opacity:.55}
+.prod.agotado .mas{background:#bbb;box-shadow:none}
+.etq-agotado{display:inline-block;background:#2b1712;color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:99px;margin-left:6px;vertical-align:middle;text-transform:uppercase}
+.en-carrito{display:inline-block;background:var(--acento);color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.carrito-c{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(560px,calc(100% - 28px));display:flex;align-items:center;gap:12px;padding:16px 20px;border-radius:22px;background:var(--tx);color:#fff;font-weight:700;z-index:50;box-shadow:0 20px 40px -14px #1d1410;animation:subeC .4s cubic-bezier(.2,.8,.2,1)}
+.carrito-c span:nth-child(2){flex:1;text-align:left}
+#carritoN{background:var(--acento);min-width:30px;height:30px;border-radius:10px;display:grid;place-items:center;padding:0 8px}
+.carrito-c.salta{animation:salta .4s}
+@keyframes subeC{from{transform:translate(-50%,120px)}}
+@keyframes salta{40%{transform:translateX(-50%) scale(1.06)}}
+.foto-prod{height:280px;background:var(--bg2) center/cover;position:relative;border-radius:28px 28px 0 0}
+.precio-grande{font:800 26px 'Bricolage Grotesque';color:var(--acento)}
+.adic{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;margin-top:8px;background:#fff;cursor:pointer;font-weight:600}
+.adic input{width:20px;height:20px;accent-color:var(--acento)}
+.adic:has(input:checked){border-color:var(--acento);background:#fff4ee}
+.contador{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:4px}
+.contador button{width:40px;height:40px;border-radius:50%;font:800 20px Inter;background:var(--bg2)}
+.contador b{min-width:28px;text-align:center;font-size:18px}
+.item-p{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
+.item-p .ft{width:56px;height:56px;border-radius:14px;background:var(--bg2) center/cover;flex:none}
+.item-p .tx{flex:1;min-width:0}
+.item-p small{display:block;color:var(--mut)}
+.item-p .contador button{width:32px;height:32px;font-size:16px}
+.tipo-p{flex:1;min-width:120px;padding:14px;border-radius:16px;border:2px solid var(--line);background:#fff;font-weight:700;text-align:center}
+.tipo-p.on{border-color:var(--acento);background:#fff4ee;color:var(--acento)}
+.totales{margin-top:16px;background:#fff;border-radius:18px;padding:14px 16px;border:1px solid var(--line)}
+.totales div{display:flex;justify-content:space-between;padding:4px 0}
+.totales .tot{font:800 22px 'Bricolage Grotesque';border-top:1px solid var(--line);margin-top:6px;padding-top:10px}
+.sello{display:inline-flex;align-items:center;justify-content:center;width:130px;height:130px;border-radius:50%;background:linear-gradient(135deg,var(--rojo),var(--naranja));color:#fff;font:800 38px 'Bricolage Grotesque';animation:sello .6s cubic-bezier(.2,1.4,.4,1) both;box-shadow:0 20px 40px -16px var(--rojo)}
+@keyframes sello{from{transform:scale(.3) rotate(-30deg);opacity:0}}
+.pie-c{text-align:center;color:var(--mut);font-size:13.5px;padding:40px 16px 10px}
+.pie-c a{color:var(--tx);font-weight:700}
+.vacio-c{text-align:center;padding:50px 10px;color:var(--mut)}

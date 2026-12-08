@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--OG-->
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/img/icono-192.png">
+<link rel="apple-touch-icon" href="/img/icono-192.png">
+<link rel="stylesheet" href="/app.css">
+<link rel="stylesheet" href="/carta.css">
+</head>
+<body class="carta">
+<!--DATOS-->
+<div id="noExiste" class="oculto" style="padding:80px 22px;text-align:center">
+  <h1 style="font-size:40px" data-es="Esta carta no existe" data-en="This menu doesn't exist"></h1>
+  <p class="mut" style="margin:12px 0 24px" data-es="Revisa el enlace o busca el negocio en el directorio." data-en="Check the link or search the directory."></p>
+  <a class="btn" href="/#restaurantes" data-es="Ver restaurantes" data-en="See restaurants"></a>
+</div>
+
+<div id="app" class="oculto">
+  <header class="portada-c" id="portada">
+    <div class="foto-c" id="fotoPortada"></div>
+    <div class="barra-c">
+      <a class="chip vidrio" href="/" aria-label="Menú Vibras">Menú<b>Vibras</b></a>
+      <span style="flex:1"></span>
+      <button class="chip vidrio" id="btnRefrescar" data-es="Actualizar" data-en="Refresh"></button>
+      <button class="chip vidrio" data-lang-btn></button>
+    </div>
+    <div class="datos-c">
+      <div class="logo-c" id="logoC"></div>
+      <div>
+        <h1 id="nombreC"></h1>
+        <p id="esloganC"></p>
+        <div class="fila" style="margin-top:10px;gap:8px" id="pildoras"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="aviso-c oculto" id="avisoC"></div>
+  <div class="cerrado-c oculto" id="cerradoC"></div>
+
+  <div class="nav-c" id="navC">
+    <div class="wrap-c"><input id="buscarC" type="search" data-ph-es="Buscar en la carta…" data-ph-en="Search the menu…"></div>
+    <div class="tabs-c" id="tabsC"></div>
+  </div>
+
+  <main class="wrap-c" id="listaC"></main>
+
+  <footer class="pie-c">
+    <p id="infoNegocio"></p>
+    <p style="margin-top:14px"><span data-es="Carta digital gratis hecha con" data-en="Free digital menu made with"></span> <a href="/">Menú Vibras</a> · <a href="/admin.html#registro" data-es="Crea la tuya" data-en="Create yours"></a></p>
+  </footer>
+
+  <button class="carrito-c oculto" id="carritoBtn"><span id="carritoN"></span><span data-es="Ver mi pedido" data-en="View my order"></span><b id="carritoTotal"></b></button>
+</div>
+
+<!-- Detalle de producto -->
+<div class="velo" id="hProd"><div class="hoja">
+  <div class="foto-prod" id="pFoto"><button class="cerrar" data-cerrar="hProd" style="position:absolute;right:14px;top:14px">×</button></div>
+  <div class="cuerpo">
+    <h2 id="pNombre" style="font-size:28px"></h2>
+    <p class="mut" id="pDesc" style="margin:6px 0 10px"></p>
+    <div class="precio-grande" id="pPrecio"></div>
+    <div id="pAdic"></div>
+    <label data-es="Nota para la cocina (opcional)" data-en="Note for the kitchen (optional)"></label>
+    <input id="pNota" maxlength="120" data-ph-es="Ej.: sin cebolla" data-ph-en="E.g.: no onion">
+    <div class="fila" style="margin-top:18px;gap:14px">
+      <div class="contador"><button id="pMenos">−</button><b id="pCant">1</b><button id="pMas">+</button></div>
+      <button class="btn" style="flex:1" id="pAgregar"></button>
+    </div>
+  </div>
+</div></div>
+
+<!-- Pedido -->
+<div class="velo" id="hPedido"><div class="hoja">
+  <div class="cab"><h3 data-es="Tu pedido" data-en="Your order"></h3><button class="cerrar" data-cerrar="hPedido">×</button></div>
+  <div class="cuerpo">
+    <div id="itemsPedido"></div>
+    <h3 style="font-size:20px;margin:20px 0 6px" data-es="¿Cómo lo quieres?" data-en="How do you want it?"></h3>
+    <div class="fila" id="tiposPedido"></div>
+    <div class="panel" style="margin-top:14px">
+      <label data-es="Tu nombre" data-en="Your name"></label><input id="cNombre" autocomplete="name" maxlength="60">
+      <div id="bCel"><label data-es="Tu celular" data-en="Your mobile"></label><input id="cCel" inputmode="numeric" maxlength="10" placeholder="3001234567" autocomplete="tel"></div>
+      <div id="bDir"><label data-es="Dirección de entrega" data-en="Delivery address"></label><input id="cDir" maxlength="160" autocomplete="street-address">
+        <label data-es="Barrio o referencia" data-en="Neighborhood or landmark"></label><input id="cBarrio" maxlength="60"></div>
+      <div id="bMesa"><label data-es="Número de mesa" data-en="Table number"></label><input id="cMesa" maxlength="10" inputmode="numeric"></div>
+      <label data-es="Forma de pago" data-en="Payment method"></label><select id="cPago"></select>
+      <p class="mut" id="datosPago" style="font-size:13px;margin-top:8px"></p>
+      <label data-es="Comentario (opcional)" data-en="Comment (optional)"></label><textarea id="cNota" maxlength="240"></textarea>
+    </div>
+    <div class="totales" id="totales"></div>
+    <button class="btn wa ancho" style="margin-top:16px;padding:17px" id="btnEnviar" data-es="Enviar pedido por WhatsApp" data-en="Send order on WhatsApp"></button>
+    <p class="mut" style="font-size:12px;text-align:center;margin-top:10px" data-es="Se abrirá WhatsApp con tu pedido listo. Solo dale enviar." data-en="WhatsApp will open with your order ready. Just tap send."></p>
+  </div>
+</div></div>
+
+<!-- Listo -->
+<div class="velo" id="hListo"><div class="hoja" style="text-align:center">
+  <div class="cuerpo" style="padding:36px 22px">
+    <div class="sello">#<span id="numListo"></span></div>
+    <h2 style="font-size:30px;margin-top:16px" data-es="¡Pedido listo!" data-en="Order ready!"></h2>
+    <p class="mut" style="margin:10px 0 20px" data-es="Si WhatsApp no se abrió, toca el botón para enviarlo al restaurante." data-en="If WhatsApp didn't open, tap the button to send it to the restaurant."></p>
+    <a class="btn wa ancho" id="waListo" target="_blank" rel="noopener" data-es="Abrir WhatsApp" data-en="Open WhatsApp"></a>
+    <button class="btn sec ancho" style="margin-top:10px" data-cerrar="hListo" data-es="Volver a la carta" data-en="Back to menu"></button>
+  </div>
+</div></div>
+
+<script src="/comun.js"></script>
+<script src="/carta.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Créditos de las fotos · Menú Vibras</title><link rel="stylesheet" href="/app.css"></head>
+<body><div class="cinta"></div><main class="wrap" style="padding:40px 18px 80px;max-width:820px">
+<a class="logo" href="/">Menú<b>Vibras</b></a><h1 style="font-size:40px;margin:20px 0 10px">Créditos de las fotos</h1>
+<p class="mut">Las fotos de esta página vienen de Wikimedia Commons, con licencias libres. Gracias a sus autores.</p><div id="l" style="margin-top:20px"></div></main>
+<script>fetch('/img/creditos.json').then(r=>r.json()).then(c=>{const e=s=>String(s||'').replace(/<[^>]*>/g,'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+document.getElementById('l').innerHTML=Object.entries(c).map(([k,v])=>`<div class="panel" style="margin-bottom:8px;display:flex;gap:12px;align-items:center"><img src="/img/${e(k)}.jpg" style="width:70px;height:70px;object-fit:cover;border-radius:12px"><div><a href="${e(v.pagina)}" target="_blank" rel="noopener">${e(v.archivo)}</a><br><small class="mut">${e(v.autor)} · ${e(v.licencia)}</small></div></div>`).join('')}).catch(()=>{})</script></body></html>

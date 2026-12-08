@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi panel · Menú Vibras</title>
+<meta name="description" content="Crea gratis la carta digital de tu restaurante y adminístrala desde el celular.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Crea gratis la carta digital de tu restaurante · Menú Vibras">
+<meta property="og:description" content="Sin mensualidad y sin comisiones. Pedidos por WhatsApp, QR y panel de administración.">
+<meta property="og:image" content="https://menu-vibras.netlify.app/img/og.jpg">
+<meta property="og:url" content="https://menu-vibras.netlify.app/admin.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d1410">
+<link rel="manifest" href="/manifest-admin.webmanifest">
+<link rel="icon" href="/img/icono-192.png">
+<link rel="apple-touch-icon" href="/img/icono-192.png">
+<link rel="stylesheet" href="/app.css">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body class="admin">
+<div class="cinta"></div>
+
+<!-- ACCESO -->
+<section id="acceso" class="acceso">
+  <div class="acceso-foto" style="background-image:url(/img/hero3.jpg)">
+    <div>
+      <a class="logo" href="/" style="color:#fff">Menú<b>Vibras</b></a>
+      <h1 data-es="Tu carta digital, gratis y para siempre" data-en="Your digital menu, free forever"></h1>
+      <p data-es="Sin mensualidad, sin comisiones. Una iniciativa de Vibras Positivas HM para que los negocios sigan adelante." data-en="No monthly fee, no commissions. An initiative by Vibras Positivas HM to keep businesses going."></p>
+    </div>
+  </div>
+  <div class="acceso-form">
+    <div class="fila" style="justify-content:flex-end"><button class="chip" data-lang-btn></button></div>
+    <div class="pestanas"><button class="on" data-pes="registro" data-es="Crear mi carta" data-en="Create my menu"></button><button data-pes="entrar" data-es="Ya tengo carta" data-en="I have a menu"></button></div>
+
+    <form id="fRegistro" autocomplete="off">
+      <label data-es="Nombre del negocio" data-en="Business name"></label>
+      <input id="rNombre" maxlength="80" required data-ph-es="Ej.: Sazón de la Casa" data-ph-en="E.g.: Home Flavor">
+      <label data-es="Dirección de tu carta" data-en="Your menu address"></label>
+      <div class="slug-caja"><span>/r/</span><input id="rSlug" maxlength="40" required inputmode="url" autocapitalize="none"></div>
+      <small id="rSlugEstado" class="mut"></small>
+      <div class="grid2">
+        <div><label data-es="WhatsApp donde llegan los pedidos" data-en="WhatsApp for orders"></label><input id="rWa" inputmode="numeric" maxlength="10" required placeholder="3001234567"></div>
+        <div><label data-es="Ciudad o municipio" data-en="City"></label><input id="rCiudad" maxlength="60" placeholder="Caucasia"></div>
+      </div>
+      <label data-es="Tipo de negocio" data-en="Type of business"></label>
+      <select id="rTipo">
+        <option>Restaurante</option><option>Comida típica</option><option>Comidas rápidas</option><option>Asadero</option><option>Pizzería</option>
+        <option>Panadería</option><option>Cafetería</option><option>Heladería</option><option>Postres</option><option>Cocina casera</option><option>Mariscos</option><option>Bar</option><option>Otro</option>
+      </select>
+      <div class="grid2">
+        <div><label data-es="Crea una clave" data-en="Create a password"></label><input id="rClave" type="password" minlength="6" required autocomplete="new-password"></div>
+        <div><label data-es="Repite la clave" data-en="Repeat password"></label><input id="rClave2" type="password" minlength="6" required autocomplete="new-password"></div>
+      </div>
+      <input id="rWeb" class="oculto" tabindex="-1" autocomplete="off">
+      <label class="check" style="margin-top:14px"><input type="checkbox" id="rAcepto" required> <span data-es="Acepto que mi carta sea pública y que los pedidos los atiendo yo directamente." data-en="I agree my menu is public and I handle orders directly."></span></label>
+      <button class="btn ancho pulso" style="margin-top:18px" data-es="Crear mi carta gratis" data-en="Create my free menu"></button>
+    </form>
+
+    <form id="fEntrar" class="oculto">
+      <label data-es="Dirección de tu carta" data-en="Your menu address"></label>
+      <div class="slug-caja"><span>/r/</span><input id="eSlug" maxlength="40" required autocapitalize="none"></div>
+      <label data-es="Clave" data-en="Password"></label><input id="eClave" type="password" required autocomplete="current-password">
+      <button class="btn ancho" style="margin-top:18px" data-es="Entrar a mi panel" data-en="Open my panel"></button>
+      <p class="mut" style="font-size:13px;margin-top:14px" data-es="¿Olvidaste la clave? Escríbele a Vibras Positivas HM al WhatsApp 311 770 0431." data-en="Forgot your password? Message Vibras Positivas HM on WhatsApp +57 311 770 0431."></p>
+    </form>
+  </div>
+</section>
+
+<!-- PANEL DEL RESTAURANTE -->
+<section id="panel" class="oculto">
+  <header class="top"><div class="wrap">
+    <a class="logo" href="/">Menú<b>Vibras</b></a>
+    <span class="chip" id="estadoChip"></span>
+    <a class="btn peq" id="verCarta" target="_blank" rel="noopener" data-es="Ver mi carta" data-en="View my menu"></a>
+  </div></header>
+  <div class="cab-panel"><div class="wrap">
+    <div class="fila" style="gap:14px"><div class="logo-mini" id="logoMini"></div><div style="flex:1;min-width:0"><h1 id="nomPanel"></h1><p class="mut" id="urlPanel"></p></div></div>
+    <nav class="tabs-panel" id="tabsPanel">
+      <button data-v="pedidos" class="on" data-es="Pedidos" data-en="Orders"></button>
+      <button data-v="carta" data-es="Mi carta" data-en="My menu"></button>
+      <button data-v="negocio" data-es="Mi negocio" data-en="My business"></button>
+      <button data-v="compartir" data-es="Compartir y QR" data-en="Share & QR"></button>
+      <button data-v="informes" data-es="Informes" data-en="Reports"></button>
+      <button data-v="mas" data-es="Más" data-en="More"></button>
+    </nav>
+  </div></div>
+  <main class="wrap" style="padding-top:18px;padding-bottom:120px">
+    <section id="v-pedidos"></section>
+    <section id="v-carta" class="oculto"></section>
+    <section id="v-negocio" class="oculto"></section>
+    <section id="v-compartir" class="oculto"></section>
+    <section id="v-informes" class="oculto"></section>
+    <section id="v-mas" class="oculto"></section>
+  </main>
+  <div class="guardar-barra oculto" id="barraGuardar">
+    <span data-es="Tienes cambios sin guardar" data-en="You have unsaved changes"></span>
+    <button class="btn" id="btnGuardar" data-es="Guardar cambios" data-en="Save changes"></button>
+  </div>
+</section>
+
+<!-- SÚPER ADMINISTRADOR (Vibras Positivas HM) -->
+<section id="super" class="oculto"><div class="wrap" style="padding:24px 18px 80px">
+  <div class="fila"><h1 style="flex:1" data-es="Negocios en Menú Vibras" data-en="Businesses on Menú Vibras"></h1><button class="btn sec peq" id="salirSuper" data-es="Salir" data-en="Sign out"></button></div>
+  <input id="qSuper" type="search" style="margin:16px 0" data-ph-es="Buscar…" data-ph-en="Search…">
+  <div id="listaSuper"></div>
+</div></section>
+
+<!-- Editor de producto -->
+<div class="velo" id="hEditor"><div class="hoja">
+  <div class="cab"><h3 id="edTitulo"></h3><button class="cerrar" data-cerrar="hEditor">×</button></div>
+  <div class="cuerpo" id="edCuerpo"></div>
+</div></div>
+
+<!-- Banco de fotos -->
+<div class="velo" id="hBanco"><div class="hoja">
+  <div class="cab"><h3 data-es="Fotos de ejemplo" data-en="Sample photos"></h3><button class="cerrar" data-cerrar="hBanco">×</button></div>
+  <div class="cuerpo"><p class="mut" style="margin-bottom:12px" data-es="Úsalas mientras tomas las fotos reales de tus platos." data-en="Use them until you take real photos of your dishes."></p><div class="banco" id="banco"></div></div>
+</div></div>
+
+<div id="imprimir"></div>
+<script src="/vendor/qrcode.js"></script>
+<script src="/comun.js"></script>
+<script src="/admin.js"></script>
+</body>
+</html>

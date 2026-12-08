@@ -1,0 +1,325 @@
+{
+ "_nota": "Robot de fotos reales (Wikimedia Commons). 'buscar' = búsqueda; 'archivo' = nombre exacto File:... para fijar una foto si sale una que no sirve. 'saltar' = saltar N resultados.",
+ "hero1": {
+  "buscar": "Colombian food restaurant table",
+  "ancho": 1800,
+  "alto": 1100
+ },
+ "hero2": {
+  "buscar": "chef cooking restaurant kitchen",
+  "ancho": 1800,
+  "alto": 1100
+ },
+ "hero3": {
+  "buscar": "people eating restaurant Colombia",
+  "ancho": 1800,
+  "alto": 1100
+ },
+ "hero4": {
+  "buscar": "street food vendor Colombia",
+  "ancho": 1800,
+  "alto": 1100
+ },
+ "paso1": {
+  "buscar": "restaurant owner cook smiling",
+  "ancho": 900,
+  "alto": 600
+ },
+ "paso2": {
+  "buscar": "woman using smartphone cafe",
+  "ancho": 900,
+  "alto": 600
+ },
+ "paso3": {
+  "buscar": "food delivery motorcycle",
+  "ancho": 900,
+  "alto": 600
+ },
+ "f1": {
+  "buscar": "plate of food restaurant dish",
+  "ancho": 800,
+  "alto": 600
+ },
+ "f2": {
+  "buscar": "smartphone hand ordering",
+  "ancho": 800,
+  "alto": 600
+ },
+ "f3": {
+  "buscar": "restaurant kitchen cooks working",
+  "ancho": 800,
+  "alto": 600
+ },
+ "f4": {
+  "buscar": "restaurant tables interior",
+  "ancho": 800,
+  "alto": 600
+ },
+ "f5": {
+  "buscar": "cashier restaurant counter",
+  "ancho": 800,
+  "alto": 600
+ },
+ "f6": {
+  "buscar": "tourists eating restaurant",
+  "ancho": 800,
+  "alto": 600
+ },
+ "historia": {
+  "buscar": "small family restaurant Latin America",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-bandeja-paisa": {
+  "buscar": "Bandeja paisa",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-sancocho": {
+  "buscar": "Sancocho Colombia",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-ajiaco": {
+  "buscar": "Ajiaco",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-pescado-frito": {
+  "buscar": "fried fish patacon coconut rice",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-arroz-con-pollo": {
+  "buscar": "Arroz con pollo",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-pollo-asado": {
+  "buscar": "pollo asado roast chicken",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-carne-asada": {
+  "buscar": "carne asada grilled steak plate",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-chicharron": {
+  "buscar": "chicharrón Colombia",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-mondongo": {
+  "buscar": "mondongo soup",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-hamburguesa": {
+  "buscar": "hamburger french fries plate",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-perro-caliente": {
+  "buscar": "hot dog Colombia",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-pizza": {
+  "buscar": "pizza margherita",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-salchipapa": {
+  "buscar": "salchipapa",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-empanadas": {
+  "buscar": "empanadas colombianas",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-arepa": {
+  "buscar": "arepa colombiana",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-arepa-rellena": {
+  "buscar": "arepa rellena",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-patacon": {
+  "buscar": "patacón plantain",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-bunuelos": {
+  "buscar": "buñuelos colombianos",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-calentado": {
+  "buscar": "calentado paisa breakfast",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-ensalada": {
+  "buscar": "fresh salad bowl",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-jugo-natural": {
+  "buscar": "fruit juice glass",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-limonada": {
+  "buscar": "limonada de coco",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-cafe": {
+  "buscar": "cup of coffee Colombia",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-postre": {
+  "buscar": "tres leches cake",
+  "ancho": 900,
+  "alto": 900
+ },
+ "banco-helado": {
+  "buscar": "ice cream cone",
+  "ancho": 900,
+  "alto": 900
+ },
+ "_banco": [
+  {
+   "clave": "banco-bandeja-paisa",
+   "nombre": "Bandeja paisa",
+   "nombreEn": "Bandeja paisa"
+  },
+  {
+   "clave": "banco-sancocho",
+   "nombre": "Sancocho",
+   "nombreEn": "Sancocho soup"
+  },
+  {
+   "clave": "banco-ajiaco",
+   "nombre": "Ajiaco",
+   "nombreEn": "Ajiaco soup"
+  },
+  {
+   "clave": "banco-pescado-frito",
+   "nombre": "Pescado frito",
+   "nombreEn": "Fried fish"
+  },
+  {
+   "clave": "banco-arroz-con-pollo",
+   "nombre": "Arroz con pollo",
+   "nombreEn": "Chicken and rice"
+  },
+  {
+   "clave": "banco-pollo-asado",
+   "nombre": "Pollo asado",
+   "nombreEn": "Roast chicken"
+  },
+  {
+   "clave": "banco-carne-asada",
+   "nombre": "Carne asada",
+   "nombreEn": "Grilled beef"
+  },
+  {
+   "clave": "banco-chicharron",
+   "nombre": "Chicharrón",
+   "nombreEn": "Pork crackling"
+  },
+  {
+   "clave": "banco-mondongo",
+   "nombre": "Mondongo",
+   "nombreEn": "Tripe soup"
+  },
+  {
+   "clave": "banco-hamburguesa",
+   "nombre": "Hamburguesa",
+   "nombreEn": "Burger"
+  },
+  {
+   "clave": "banco-perro-caliente",
+   "nombre": "Perro caliente",
+   "nombreEn": "Hot dog"
+  },
+  {
+   "clave": "banco-pizza",
+   "nombre": "Pizza",
+   "nombreEn": "Pizza"
+  },
+  {
+   "clave": "banco-salchipapa",
+   "nombre": "Salchipapa",
+   "nombreEn": "Sausage and fries"
+  },
+  {
+   "clave": "banco-empanadas",
+   "nombre": "Empanadas",
+   "nombreEn": "Empanadas"
+  },
+  {
+   "clave": "banco-arepa",
+   "nombre": "Arepa",
+   "nombreEn": "Arepa"
+  },
+  {
+   "clave": "banco-arepa-rellena",
+   "nombre": "Arepa rellena",
+   "nombreEn": "Stuffed arepa"
+  },
+  {
+   "clave": "banco-patacon",
+   "nombre": "Patacón",
+   "nombreEn": "Fried plantain"
+  },
+  {
+   "clave": "banco-bunuelos",
+   "nombre": "Buñuelos",
+   "nombreEn": "Cheese fritters"
+  },
+  {
+   "clave": "banco-calentado",
+   "nombre": "Desayuno calentado",
+   "nombreEn": "Colombian breakfast"
+  },
+  {
+   "clave": "banco-ensalada",
+   "nombre": "Ensalada",
+   "nombreEn": "Salad"
+  },
+  {
+   "clave": "banco-jugo-natural",
+   "nombre": "Jugo natural",
+   "nombreEn": "Fresh juice"
+  },
+  {
+   "clave": "banco-limonada",
+   "nombre": "Limonada",
+   "nombreEn": "Lemonade"
+  },
+  {
+   "clave": "banco-cafe",
+   "nombre": "Café",
+   "nombreEn": "Coffee"
+  },
+  {
+   "clave": "banco-postre",
+   "nombre": "Postre",
+   "nombreEn": "Dessert"
+  },
+  {
+   "clave": "banco-helado",
+   "nombre": "Helado",
+   "nombreEn": "Ice cream"
+  }
+ ]
+}

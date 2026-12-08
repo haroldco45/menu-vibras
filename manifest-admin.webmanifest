@@ -1,0 +1,14 @@
+{
+  "name": "Mi panel · Menú Vibras",
+  "short_name": "Mi panel",
+  "description": "Administra tu carta digital y tus pedidos",
+  "start_url": "/admin.html",
+  "display": "standalone",
+  "background_color": "#fbf5ee",
+  "theme_color": "#1d1410",
+  "lang": "es-CO",
+  "icons": [
+    { "src": "/img/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
